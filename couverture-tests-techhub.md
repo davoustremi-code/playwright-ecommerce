@@ -67,16 +67,16 @@ Cocher `[x]` quand le scénario est automatisé. Noter les anomalies dans la sec
 
 ## Connexion / Inscription – `/auth` (P1)
 
-- [x] Bascule entre les onglets Connexion et Inscription
-- [x] Connexion avec identifiants valides
-- [x] Connexion avec mauvais mot de passe
-- [x] Connexion avec champs vides
-- [ ] Connexion avec format d'email invalide
-- [ ] Inscription valide (nom complet, email, mot de passe, confirmation)
-- [ ] Inscription avec mots de passe différents
-- [ ] Inscription avec un email déjà utilisé
-- [ ] Inscription avec champs obligatoires vides
-- [ ] Lien « Mot de passe oublié ? »
+- [x] ✅  Bascule entre les onglets Connexion et Inscription
+- [x] ✅  Connexion avec identifiants valides
+- [x] ✅  Connexion avec mauvais mot de passe
+- [x] ✅  Connexion avec champs vides
+- [x] ✅  Connexion avec format d'email invalide
+- [x] ✅  Inscription valide (nom complet, email, mot de passe, confirmation)
+- [x] ✅  Inscription avec mots de passe différents
+- [x] ✅  Inscription avec un email déjà utilisé
+- [x] ✅  Inscription avec champs obligatoires vides
+- [x] ✅  Lien « Mot de passe oublié ? »
 
 ## Commande – `/checkout` (P1)
 

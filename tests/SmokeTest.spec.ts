@@ -49,7 +49,7 @@ test('Parcours achat : depuis inscription jusqua validation commande', { tag: '@
         await AuthentificationPage.ConfirmPasswordInput.fill(password);
         await expect(AuthentificationPage.ConfirmPasswordInput).toHaveValue(password);
         await AuthentificationPage.signupButton.click();
-        await expect(AuthentificationPage.signupSuccessMessage).toBeVisible();
+        await expect(AuthentificationPage.notification).toContainText('Inscription réussie !Vérifiez votre email pour confirmer votre compte.');
     });
 
     await test.step('se rendre sur la page produits', async () => {
