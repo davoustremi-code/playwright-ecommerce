@@ -98,9 +98,9 @@ test.describe('Connection', () => {
         });
     });
 
-    test ('Lien « Mot de passe oublié ? »', async ({ AuthentificationPage }) => {
-
-        await test.step('executer la fonction mot de passe oublié', async () => {
+    test ('Lien « Mot de passe oublié ? »', async ({ AuthentificationPage, browserName }) => {
+        test.skip(browserName !== 'chromium', 'Le site limite à une demande par minute pour un même email');
+            await test.step('executer la fonction mot de passe oublié', async () => {
             await AuthentificationPage.forgotPassword();
         }); 
         
