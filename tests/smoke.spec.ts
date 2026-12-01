@@ -86,27 +86,13 @@ test('Parcours achat : depuis inscription jusqua validation commande', { tag: '@
     await test.step('Remplir les informations de livraison', async () => {
         // Attendre le pré-remplissage de l'e-mail : signale que les données du compte sont chargées (sinon la livraison ne passe pas au paiement)
         await expect(CheckoutPage.ShippingMailInput).toHaveValue(email);
-        await CheckoutPage.fillFirstName(firstName);
-        await CheckoutPage.fillLastName(lastName);
-        await CheckoutPage.fillPhone(phone);
-        await CheckoutPage.fillAddress(address);
-        await CheckoutPage.fillCity(city);
-        await CheckoutPage.fillPostaleCode(zipCode);
-        await CheckoutPage.placeOrder();
+        await CheckoutPage.fillShippingForm(firstName, lastName, phone, address, city, zipCode);
         });
 
         await test.step('Remplir les informations de paiement', async () => {
-            await CheckoutPage.fillPaymentCardNumber(cardNumber);
-            await expect(CheckoutPage.PaymentCardNumberInput).toHaveValue(cardNumber);
-            await CheckoutPage.fillPaymentCardName(cardName);
-            await expect(CheckoutPage.PaymentCardNameInput).toHaveValue(cardName);
-            await CheckoutPage.fillPaymentExpirationDate(expirationDate);
-            await expect(CheckoutPage.PaymentExpirationDateInput).toHaveValue(expirationDate);
-            await CheckoutPage.fillPaymentCvc(cvc);
-            await expect(CheckoutPage.PaymentCvvInput).toHaveValue(cvc);
+            await CheckoutPage.fillPaymentForm(cardNumber, cardName, expirationDate, cvc);
             });
-        await test.step('Soumettre le paiement et vérifier la confirmation de commande', async () => {
-            await CheckoutPage.submitPayment();
+        await test.step('Vérifier la confirmation de commande', async () => {
             await expect(CheckoutPage.OrderConfirmationCard).toBeVisible();
             await expect(CheckoutPage.OrderNumber).toBeVisible();
         });

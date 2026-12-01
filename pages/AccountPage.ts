@@ -8,7 +8,7 @@ export class AccountPage {
   readonly accountFullnameInput: Locator;
   readonly accountPhoneInput: Locator;
   readonly accountAddressInput: Locator;
-  readonly accountpostalCodeInput: Locator;
+  readonly accountZipCodeInput: Locator;
   readonly accountSaveButton: Locator;
 
   // 2. Constructeur : on définit les locators
@@ -19,7 +19,7 @@ export class AccountPage {
     this.accountFullnameInput = page.getByTestId('account-fullname-input');
     this.accountPhoneInput = page.getByTestId('account-phone-input');
     this.accountAddressInput = page.getByTestId('account-address-input');
-    this.accountpostalCodeInput = page.getByTestId('account-postalcode-input');
+    this.accountZipCodeInput = page.getByTestId('account-postalcode-input');
     this.accountSaveButton = page.getByTestId('account-save-button');
   }
 
@@ -45,7 +45,7 @@ export class AccountPage {
     await this.accountAddressInput.fill(address);
   }
   async fillAccountPostalCode(postalCode: string) {
-    await this.accountpostalCodeInput.fill(postalCode);
+    await this.accountZipCodeInput.fill(postalCode);
   }
   async saveAccount() {
     await this.accountSaveButton.click();
