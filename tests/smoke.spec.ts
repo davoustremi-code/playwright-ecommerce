@@ -2,7 +2,7 @@ import { test, expect } from '../fixtures/fixtures';
 import {fakerFR as faker} from '@faker-js/faker';
 
 
-test('Parcours achat : depuis inscription jusqua validation commande', { tag: '@smoke' },async ({ HomePage, AuthentificationPage, CatalogPage, ProductDetailPage, CartPage, HeaderComponent, CheckoutPage }) => {
+test('Parcours achat : depuis inscription jusqua validation commande', { tag: '@smoke' },async ({ HomePage, AuthenticationPage, CatalogPage, ProductDetailPage, CartPage, HeaderComponent, CheckoutPage }) => {
     const firstName = faker.person.firstName();
     const lastName = faker.person.lastName();
     const fullName = `${firstName} ${lastName}`;
@@ -28,28 +28,28 @@ test('Parcours achat : depuis inscription jusqua validation commande', { tag: '@
 
     await test.step('se rendre sur la page authentification ', async () => {
         await HeaderComponent.profile();
-        await expect(AuthentificationPage.page).toHaveURL(/auth/);
+        await expect(AuthenticationPage.page).toHaveURL(/auth/);
     });
     await test.step('cliquer sur le bouton inscription', async () => {
-        await AuthentificationPage.openSignupTab();
-        await expect(AuthentificationPage.signupNameInput).toBeVisible();
-        await expect(AuthentificationPage.signupEmailInput).toBeVisible();
-        await expect(AuthentificationPage.signupPasswordInput).toBeVisible();
-        await expect(AuthentificationPage.ConfirmPasswordInput).toBeVisible();
-        await expect(AuthentificationPage.signupButton).toBeVisible();
+        await AuthenticationPage.openSignupTab();
+        await expect(AuthenticationPage.signupNameInput).toBeVisible();
+        await expect(AuthenticationPage.signupEmailInput).toBeVisible();
+        await expect(AuthenticationPage.signupPasswordInput).toBeVisible();
+        await expect(AuthenticationPage.ConfirmPasswordInput).toBeVisible();
+        await expect(AuthenticationPage.signupButton).toBeVisible();
     });
 
     await test.step('Remplir le formulaire dinscription', async () => {
-        await AuthentificationPage.signupNameInput.fill(fullName);
-        await expect(AuthentificationPage.signupNameInput).toHaveValue(fullName);
-        await AuthentificationPage.signupEmailInput.fill(email);
-        await expect(AuthentificationPage.signupEmailInput).toHaveValue(email);
-        await AuthentificationPage.signupPasswordInput.fill(password);
-        await expect(AuthentificationPage.signupPasswordInput).toHaveValue(password);
-        await AuthentificationPage.ConfirmPasswordInput.fill(password);
-        await expect(AuthentificationPage.ConfirmPasswordInput).toHaveValue(password);
-        await AuthentificationPage.signupButton.click();
-        await expect(AuthentificationPage.notification).toContainText('Inscription réussie !Vérifiez votre email pour confirmer votre compte.');
+        await AuthenticationPage.signupNameInput.fill(fullName);
+        await expect(AuthenticationPage.signupNameInput).toHaveValue(fullName);
+        await AuthenticationPage.signupEmailInput.fill(email);
+        await expect(AuthenticationPage.signupEmailInput).toHaveValue(email);
+        await AuthenticationPage.signupPasswordInput.fill(password);
+        await expect(AuthenticationPage.signupPasswordInput).toHaveValue(password);
+        await AuthenticationPage.ConfirmPasswordInput.fill(password);
+        await expect(AuthenticationPage.ConfirmPasswordInput).toHaveValue(password);
+        await AuthenticationPage.signupButton.click();
+        await expect(AuthenticationPage.notification).toContainText('Inscription réussie !Vérifiez votre email pour confirmer votre compte.');
     });
 
     await test.step('se rendre sur la page produits', async () => {

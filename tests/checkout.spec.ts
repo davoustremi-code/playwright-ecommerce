@@ -36,7 +36,7 @@ test.describe('Utilisateur non connecté', () => {
         });
     });
 
-    test ('Le bouton « Se connecter » mène à la page de connexion', async ({ CheckoutPage, AuthentificationPage }) => {
+    test ('Le bouton « Se connecter » mène à la page de connexion', async ({ CheckoutPage, AuthenticationPage }) => {
 
         await test.step('Cliquer sur le bouton « Se connecter »', async () => {
             await CheckoutPage.goToLogin();
@@ -44,8 +44,8 @@ test.describe('Utilisateur non connecté', () => {
         });
 
         await test.step('Vérifie la redirection vers la page de connexion', async () => {
-            await expect(AuthentificationPage.page).toHaveURL(/auth/);
-            await expect(AuthentificationPage.loginButton).toBeVisible();
+            await expect(AuthenticationPage.page).toHaveURL(/auth/);
+            await expect(AuthenticationPage.loginButton).toBeVisible();
 
         });
     });
@@ -66,11 +66,11 @@ test.describe('Utilisateur non connecté', () => {
 
 test.describe('Utilisateur connecté', () => {
 
-    test.beforeEach(async ({ AuthentificationPage }) => {
-        await AuthentificationPage.goto();
-        await AuthentificationPage.login(process.env.LOGIN_EMAIL!, process.env.LOGIN_PASSWORD!);
-        await expect(AuthentificationPage.notification).toContainText('Connexion réussie');
-        await expect(AuthentificationPage.page).toHaveURL(process.env.URL!);
+    test.beforeEach(async ({ AuthenticationPage }) => {
+        await AuthenticationPage.goto();
+        await AuthenticationPage.login(process.env.LOGIN_EMAIL!, process.env.LOGIN_PASSWORD!);
+        await expect(AuthenticationPage.notification).toContainText('Connexion réussie');
+        await expect(AuthenticationPage.page).toHaveURL(process.env.URL!);
 
     });
 

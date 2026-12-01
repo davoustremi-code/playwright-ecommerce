@@ -34,7 +34,7 @@ playwright-ecommerce/
 │   │   ├── HeaderComponent.ts
 │   │   └── FooterComponent.ts
 │   ├── HomePage.ts
-│   ├── AuthentificationPage.ts
+│   ├── AuthenticationPage.ts
 │   ├── CatalogPage.ts
 │   ├── ProductDetailPage.ts
 │   ├── CartPage.ts
@@ -46,7 +46,8 @@ playwright-ecommerce/
 │   └── fixtures.ts           # Fixtures qui fournissent les Page Objects aux tests
 ├── tests/
 │   ├── smoke.spec.ts         # Smoke test du parcours d'achat complet
-│   └── authentification.spec.ts  # Tests connexion / inscription / mot de passe oublié
+│   ├── authentication.spec.ts  # Tests connexion / inscription / mot de passe oublié
+│   └── checkout.spec.ts      # Tests de la page commande (connecté / non connecté)
 ├── couverture-tests-techhub.md   # Liste de couverture et anomalies constatées
 └── playwright.config.ts      # Configuration Playwright (navigateurs, baseURL, rapports)
 ```
