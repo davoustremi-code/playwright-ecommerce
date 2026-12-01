@@ -80,8 +80,8 @@ Cocher `[x]` quand le scénario est automatisé. Noter les anomalies dans la sec
 
 ## Commande – `/checkout` (P1)
 
-- [ ] Utilisateur non connecté : écran « Connexion requise », bouton « Se connecter » et « Retour au panier »
-- [ ] Utilisateur connecté : parcours d'achat complet jusqu'à la confirmation (smoke test)
+- [x] ✅  Utilisateur non connecté : écran « Connexion requise », bouton « Se connecter » et « Retour au panier »
+- [x] ✅  Utilisateur connecté : parcours d'achat complet jusqu'à la confirmation (smoke test)
 
 ## Contact – `/contact` (P2)
 

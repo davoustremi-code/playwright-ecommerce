@@ -1,6 +1,6 @@
 import { test as base } from '@playwright/test';
 import { HomePage } from '../pages/HomePage';
-import { AuthentificationPage } from '../pages/AuthentificationPage';
+import { AuthenticationPage } from '../pages/AuthenticationPage';
 import { CatalogPage } from '../pages/CatalogPage';
 import { ProductDetailPage } from '../pages/ProductDetailPage';
 import { CartPage } from '../pages/CartPage';
@@ -10,7 +10,7 @@ import { CheckoutPage } from '../pages/CheckoutPage';
 
 type Fixtures = {
   HomePage: HomePage;                               // ② type
-  AuthentificationPage: AuthentificationPage;       // ② type
+  AuthenticationPage: AuthenticationPage;       // ② type
   CatalogPage: CatalogPage;                          // ② type
   ProductDetailPage: ProductDetailPage;                          // ② type
   CartPage: CartPage;                          // ② type
@@ -22,8 +22,8 @@ const test = base.extend<Fixtures>({
   HomePage: async ({ page }, use) => {               // ③ extend
     await use(new HomePage(page));
   },
-  AuthentificationPage: async ({ page }, use) => {  // ③ extend
-    await use(new AuthentificationPage(page));
+  AuthenticationPage: async ({ page }, use) => {  // ③ extend
+    await use(new AuthenticationPage(page));
   },
   CatalogPage: async ({ page }, use) => {  // ③ extend
     await use(new CatalogPage(page));

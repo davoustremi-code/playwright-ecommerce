@@ -1,6 +1,6 @@
 import { Page, Locator } from '@playwright/test';
 
-export class AuthentificationPage {
+export class AuthenticationPage {
   // 1. Propriétés : la page + les locators
   readonly page: Page;
   readonly signupTab: Locator;
