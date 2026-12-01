@@ -40,9 +40,13 @@ playwright-ecommerce/
 │   ├── CartPage.ts
 │   ├── CheckoutPage.ts
 │   └── AccountPage.ts
+├── env/
+│   └── .env.example          # Modèle des variables d'environnement (à copier en .env.recette)
+├── fixtures/
+│   └── fixtures.ts           # Fixtures qui fournissent les Page Objects aux tests
 ├── tests/
-│   ├── fixtures.ts           # Fixtures qui fournissent les Page Objects aux tests
-│   └── SmokeTest.spec.ts     # Smoke test du parcours d'achat complet
+│   ├── smoke.spec.ts         # Smoke test du parcours d'achat complet
+│   └── authentification.spec.ts  # Tests connexion / inscription / mot de passe oublié
 ├── couverture-tests-techhub.md   # Liste de couverture et anomalies constatées
 └── playwright.config.ts      # Configuration Playwright (navigateurs, baseURL, rapports)
 ```
@@ -97,13 +101,16 @@ npx playwright install --with-deps                                         # ins
 
 ### Configuration
 
-Créer le fichier `env/.env.recette` avec l'URL du site testé :
+Copier le modèle `env/.env.example` en `env/.env.recette`, puis renseigner les valeurs :
 
 ```
 URL=https://shop.missionplaywright.fr/
+LOGIN_EMAIL=
+LOGIN_PASSWORD=
+WRONG_LOGIN_EMAIL=
 ```
 
-Ce fichier n'est pas versionné. En intégration continue, l'URL est fournie par un secret GitHub.
+Le fichier `.env.recette` n'est pas versionné. En intégration continue, ces valeurs sont fournies par des secrets GitHub.
 
 ### Exécution
 

@@ -9,6 +9,7 @@ node_modules/
 
 # Variables d'environnement (informations sensibles)
 .env.*
+!.env.example
 
 # Allure (fichiers générés à chaque lancement)
 allure-results/
