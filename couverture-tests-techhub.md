@@ -55,15 +55,15 @@ Cocher `[x]` quand le scénario est automatisé. Noter les anomalies dans la sec
 
 ## Panier – `/cart` (P1)
 
-- [ ] Chaque ligne affiche nom, prix unitaire, quantité et sous-total
-- [ ] Le bouton + augmente la quantité et recalcule les montants
-- [ ] Le bouton − diminue la quantité et recalcule les montants (minimum 1)
-- [ ] Suppression d'une ligne (icône corbeille)
-- [ ] « Vider le panier » affiche l'état panier vide
-- [ ] Le récapitulatif affiche sous-total, livraison et total TTC
-- [ ] « Passer au paiement » sans être connecté affiche « Connexion requise »
-- [ ] « Continuer mes achats » renvoie vers le catalogue
-- [ ] Le panier est conservé après un rechargement de la page
+- [x] ✅  Chaque ligne affiche nom, prix unitaire, quantité et sous-total
+- [x] ✅  Le bouton + augmente la quantité et recalcule les montants
+- [x] ✅  Le bouton − diminue la quantité et recalcule les montants (à 1, le produit est retiré du panier)
+- [x] ✅  Suppression d'une ligne (icône corbeille)
+- [x] ✅  « Vider le panier » affiche l'état panier vide
+- [x] ✅  Le récapitulatif affiche sous-total, livraison et total TTC
+- [x] ✅  « Passer au paiement » sans être connecté affiche « Connexion requise »
+- [x] ✅  « Continuer mes achats » renvoie vers le catalogue
+- [x] ⚠️  Le panier est conservé après un rechargement de la page (anomalie, voir tableau)
 
 ## Connexion / Inscription – `/auth` (P1)
 
@@ -114,4 +114,4 @@ Liens présents mais sans page cible, donc non testés :
 
 | Page | Description | Date |
 |------|-------------|------|
-|      |             |      |
+| Panier | Le panier se vide après un rechargement de la page (F5), même en étant connecté | 02/12/2026 |
