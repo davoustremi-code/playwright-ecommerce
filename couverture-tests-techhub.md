@@ -39,19 +39,19 @@ Cocher `[x]` quand le scénario est automatisé. Noter les anomalies dans la sec
 - [ ] Filtre par prix (Tous les prix, Moins de 100 €, 100 € - 200 €, Plus de 200 €) avec mise à jour du compteur
 - [ ] Combinaison filtre catégorie + filtre prix
 - [ ] Ajout rapide au panier depuis une carte produit
-- [ ] Produit en rupture de stock (Hub USB-C 12-en-1) : badge affiché, ajout impossible
+- [ ] Produit en rupture de stock (Casque VR Gaming) : badge affiché, ajout impossible
 - [ ] Le clic sur une carte ouvre la fiche produit
 
 ## Fiche produit – `/product/:id` (P1)
 
-- [ ] Affichage des infos : nom, catégorie, note, prix, prix barré, description, caractéristiques, stock
-- [ ] « Ajouter au panier » met à jour le compteur du header
-- [ ] Bouton favori
-- [ ] Bouton partage
-- [ ] Les produits similaires sont de la même catégorie
-- [ ] « Retour au catalogue » fonctionne
-- [ ] Fiche d'un produit en rupture de stock
-- [ ] Comportement avec un ID inexistant (ex. `/product/999`)
+- [x] ✅  Affichage des infos : nom, catégorie, note, prix, prix barré, description, caractéristiques, stock
+- [x] ✅  « Ajouter au panier » met à jour le compteur du header
+- [x] ⚠️  Bouton favori (anomalie, voir tableau)
+- [x] ⚠️  Bouton partage (anomalie, voir tableau)
+- [x] ✅  Les produits similaires sont de la même catégorie
+- [x] ✅  « Retour au catalogue » fonctionne
+- [x] ✅  Fiche d'un produit en rupture de stock (Casque VR Gaming, produit 12)
+- [x] ✅  Comportement avec un ID inexistant (ex. `/product/999`)
 
 ## Panier – `/cart` (P1)
 
@@ -99,13 +99,11 @@ Cocher `[x]` quand le scénario est automatisé. Noter les anomalies dans la sec
 - [ ] Lien FAQ vers `/contact#faq`
 - [ ] Lien email `mailto:contact@techhub.fr`
 - [ ] Lien téléphone `tel:+33123456789`
+- [ ] Liens Carrières, Presse, Blog, Livraison, Retours, CGV, Confidentialité, Cookies, Mentions légales : renvoient au minimum vers l'accueil (`/`)
+- [ ] Liens réseaux sociaux (Facebook, Twitter, Instagram, LinkedIn) : pour l'instant en `#`, ils ne mènent nulle part
 
-## Hors périmètre (fonctionnalités non implémentées)
+## Hors périmètre
 
-Liens présents mais sans page cible, donc non testés :
-
-- Réseaux sociaux (Facebook, Twitter, Instagram, LinkedIn) : lien `#`
-- Carrières, Presse, Blog, Livraison, Retours, CGV, Confidentialité, Cookies, Mentions légales : renvoient vers l'accueil (`/`)
 - Seuil de livraison gratuite (dès 50 €) : tous les produits coûtent plus de 50 €, le cas en dessous du seuil n'est pas atteignable
 
 ---
@@ -115,3 +113,5 @@ Liens présents mais sans page cible, donc non testés :
 | Page | Description | Date |
 |------|-------------|------|
 | Panier | Le panier se vide après un rechargement de la page (F5), même en étant connecté | 02/12/2026 |
+| Fiche produit | Le bouton favori ne fait rien : pas de changement sur le cœur, pas de message | 02/12/2026 |
+| Fiche produit | Le bouton partage ne fait rien : pas de message, rien de copié | 02/12/2026 |
