@@ -12,6 +12,10 @@ export class HeaderComponent {
   readonly cartLink: Locator;
   readonly profileLink: Locator;
   readonly cartCount: Locator;
+  readonly searchInput: Locator;
+  readonly mobileMenuButton: Locator;
+  readonly mobileProductsLink: Locator;
+  readonly mobileLoginLink: Locator;
 
 
 
@@ -27,7 +31,11 @@ export class HeaderComponent {
     this.cartLink = page.getByTestId('cart-button');
     this.profileLink = page.getByTestId('login-button');
     this.cartCount = page.getByTestId('cart-count');
-    
+    this.searchInput = page.locator('header input');
+    this.mobileMenuButton = page.getByTestId('mobile-menu-button');
+    this.mobileProductsLink = page.locator('header').getByRole('link', { name: 'Produits' });
+    this.mobileLoginLink = page.locator('header').getByRole('link', { name: 'Connexion' });
+
   }
 
   async profile() {
@@ -53,6 +61,12 @@ export class HeaderComponent {
   }
   async goToNavLinkContact() {
     await this.navLinkContact.click();
+  }
+  async openMobileMenu() {
+    await this.mobileMenuButton.click();
+  }
+  async goToMobileLogin() {
+    await this.mobileLoginLink.click();
   }
 }
 
