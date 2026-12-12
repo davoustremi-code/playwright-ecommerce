@@ -11,7 +11,8 @@ export class HeaderComponent {
   readonly searchButton: Locator;
   readonly cartLink: Locator;
   readonly profileLink: Locator;
-  
+  readonly cartCount: Locator;
+
 
 
   // 2. Constructeur : on définit les locators
@@ -25,6 +26,7 @@ export class HeaderComponent {
     this.searchButton = page.getByTestId('search-button');
     this.cartLink = page.getByTestId('cart-button');
     this.profileLink = page.getByTestId('login-button');
+    this.cartCount = page.getByTestId('cart-count');
     
   }
 

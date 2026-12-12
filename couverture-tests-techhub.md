@@ -30,17 +30,18 @@ Cocher `[x]` quand le scénario est automatisé. Noter les anomalies dans la sec
 
 ## Catalogue – `/products` (P2)
 
-- [ ] Les 12 produits s'affichent avec un compteur cohérent
-- [ ] Tri « Nouveautés »
-- [ ] Tri « Popularité »
-- [ ] Tri « Prix croissant »
-- [ ] Tri « Prix décroissant »
-- [ ] Filtre par catégorie (Toutes, Accessoires, Maison Connectée, Gaming, Bureau) avec mise à jour du compteur
-- [ ] Filtre par prix (Tous les prix, Moins de 100 €, 100 € - 200 €, Plus de 200 €) avec mise à jour du compteur
-- [ ] Combinaison filtre catégorie + filtre prix
-- [ ] Ajout rapide au panier depuis une carte produit
-- [ ] Produit en rupture de stock (Casque VR Gaming) : badge affiché, ajout impossible
-- [ ] Le clic sur une carte ouvre la fiche produit
+- [x] ✅  Les 12 produits s'affichent avec un compteur cohérent
+- [x] ✅  Tri « Nouveautés »
+- [x] ✅  Tri « Popularité »
+- [x] ✅  Tri « Prix croissant »
+- [x] ✅  Tri « Prix décroissant »
+- [x] ✅  Filtre par catégorie (Toutes, Accessoires, Maison Connectée, Gaming, Bureau) avec mise à jour du compteur
+- [x] ✅  Filtre par prix (Tous les prix, Moins de 100 €, 100 € - 200 €, Plus de 200 €) avec mise à jour du compteur
+- [x] ✅  Combinaison filtre catégorie + filtre prix
+- [x] ✅  Ajout rapide au panier depuis une carte produit
+- [x] ✅  Produit en rupture de stock (Casque VR Gaming) : badge affiché, ajout impossible
+- [x] ✅  Le clic sur une carte ouvre la fiche produit
+- [x] ✅  Bascule entre la vue grille et la vue liste
 
 ## Fiche produit – `/product/:id` (P1)
 
