@@ -12,12 +12,12 @@ Cocher `[x]` quand le scénario est automatisé. Noter les anomalies dans la sec
 
 ## Header – `HeaderComponent` (P2)
 
-- [ ] Le logo renvoie à l'accueil
-- [ ] Les liens Accueil, Produits, À propos et Contact mènent aux bonnes pages
-- [ ] L'icône de recherche fonctionne
-- [ ] L'icône panier affiche un compteur mis à jour après un ajout
-- [ ] L'icône compte mène à la page de connexion (`/auth`)
-- [ ] Le menu burger fonctionne en affichage mobile
+- [x] ✅  Le logo renvoie à l'accueil
+- [x] ✅  Les liens Accueil, Produits, À propos et Contact mènent aux bonnes pages
+- [x] ⚠️  L'icône de recherche fonctionne (anomalie, voir tableau)
+- [x] ✅  L'icône panier affiche un compteur mis à jour après un ajout
+- [x] ✅  L'icône compte mène à la page de connexion (`/auth`)
+- [x] ✅  Le menu burger fonctionne en affichage mobile
 
 ## Accueil – `/` (P3)
 
@@ -116,3 +116,4 @@ Cocher `[x]` quand le scénario est automatisé. Noter les anomalies dans la sec
 | Panier | Le panier se vide après un rechargement de la page (F5), même en étant connecté | 02/12/2026 |
 | Fiche produit | Le bouton favori ne fait rien : pas de changement sur le cœur, pas de message | 02/12/2026 |
 | Fiche produit | Le bouton partage ne fait rien : pas de message, rien de copié | 02/12/2026 |
+| Header | Le bouton de recherche du header ne fait rien : aucun champ de recherche ne s'affiche | 12/12/2026 |
